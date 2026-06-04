@@ -90,7 +90,7 @@ export default function RivanaLivingWebsite() {
 
             <textarea
               placeholder="Tell us about your business"
-              rows="5"
+              rows={5}
               className="md:col-span-2 p-4 rounded-xl text-black"
             ></textarea>
 
